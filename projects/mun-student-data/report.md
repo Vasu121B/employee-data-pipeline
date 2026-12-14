@@ -1,15 +1,16 @@
-# Findings (sample data)
+# What I found
 
-Cleaned 3,060 raw sample records down to 3,000 by removing 60 exact
-duplicates. Program names arrived in mixed case and were standardised.
-Credit hours arrived as "3", "3.0", "three", and "6"; all are numbers now.
-272 records (9.1%) have no grade. I kept those blank instead
-of filling in a guess, so a follow-up list can be pulled from them.
+I started with 3,060 sample records. 60 were exact duplicates, so I
+removed them. That left 3,000.
 
-Largest program in the sample: Biology (532 students).
-Highest average grade: Biology (72.7).
-Average grade overall: 72.3.
+Program names came in mixed case, like "BIOLOGY" and "biology". I made
+them all the same. Credits came as 3, 3.0, "three", and 6. Now they're
+all numbers.
 
-What an office would do next: chase the missing grades by term, check
-duplicate student IDs before reporting headcount, and keep the cleaning
-log with every report so the numbers can be traced.
+272 records have no grade. I left those blank. If I filled in a guess,
+the average grade would look better than it is, and nobody could tell
+which grades were real. Blank means the office can pull a list and
+follow up.
+
+Biology was the biggest program in the sample, 532 students, and it also
+had the highest average grade, 72.7. The overall average was 72.3.
