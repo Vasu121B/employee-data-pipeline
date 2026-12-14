@@ -1,0 +1,5 @@
+Raw rows: 3060
+Exact duplicates removed: 60
+Missing grades kept as blank: 272
+Rows dropped for missing key fields: 0
+Clean rows: 3000
