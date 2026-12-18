@@ -1,24 +1,21 @@
 # Employee data cleaning
 
-Personal project using sample employee records I generated myself.
+Personal project using sample employee records.
 
-I wanted practice with a file that is not already clean, so the raw
-file has duplicates, missing values, dates in five formats, department
-names written in mixed case, status typos like "Actve", and some
-salaries stored as text.
+The raw file is messy on purpose: duplicates, missing values, dates in
+five formats, department names in mixed case, status typos like
+"Actve", and salaries stored as text.
 
-`clean_data.py` trims spaces, fixes the department and status spellings,
-puts dates in YYYY-MM-DD form, and drops exact duplicates. Rows with no
-name, department or start date are dropped too. Missing salary stays
-missing. I did not want to invent a number.
+`clean_data.py` trims spaces, standardises department and status
+spellings, puts dates in YYYY-MM-DD form, and removes duplicates and
+rows missing a name, department or start date. Missing salaries stay
+blank rather than guessed, so salary averages only use real values in
+the file.
 
-5,150 rows went in. 4,345 stayed. 76 were duplicates and 729 were
-missing a required field.
-
-After that `load_db.py` puts the clean rows in SQLite. There were still
-33 repeated ids with small differences, so the database has 4,312 rows.
-`analysis.sql` has six queries, for example median salary by department
-and hires per year. Results are in `findings.md`.
+`load_db.py` loads the clean records into SQLite, keeping one row per
+employee ID. `analysis.sql` holds six queries, including median salary
+by department and hires per year. `findings.md` lists what each query
+checks.
 
 Run it:
 
