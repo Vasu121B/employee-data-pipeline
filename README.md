@@ -1,6 +1,6 @@
 # Employee data cleaning
 
-Personal project. The employee data is made up, I generated it myself.
+Personal project using sample employee records I generated myself.
 
 I wanted practice with a file that is not already clean, so the raw
 file has duplicates, missing values, dates in five formats, department

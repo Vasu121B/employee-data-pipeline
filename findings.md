@@ -1,6 +1,6 @@
 # Findings
 
-From `analysis.sql` on `data/employees.db`. The data is made up (see README).
+From `analysis.sql` on `data/employees.db`. Sample records only (see README).
 
 Sales is the biggest department (946 people), then Finance (761) and
 Human Resources (728). Marketing is smallest at 477.
